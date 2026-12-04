@@ -36,22 +36,22 @@ Total: **16,517** lines of code across **173** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,953 · **Forks**: 377 · **Open issues**: 10 · **Contributors**: 7
+- **Stars**: 1,953 · **Forks**: 378 · **Open issues**: 10 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 8 · **Open PRs**: 2 · **Closed issues**: 7 · **Open issues**: 3 · **Commits**: 38
+- **Releases**: 2 · **Merged PRs**: 8 · **Open PRs**: 3 · **Closed issues**: 7 · **Open issues**: 3 · **Commits**: 38
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-03 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-05 | 0 | 2 | 2 | 0 | 0 | 3 |
-| 360d | 2025-12-07 | 2 | 8 | 2 | 7 | 3 | 30 |
-| last720d | 2024-12-12 | 2 | 8 | 2 | 7 | 3 | 38 |
+| 30d | 2026-11-04 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-05 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last180d | 2026-06-07 | 0 | 2 | 3 | 0 | 0 | 3 |
+| 360d | 2025-12-09 | 2 | 8 | 3 | 7 | 3 | 30 |
+| last720d | 2024-12-14 | 2 | 8 | 3 | 7 | 3 | 38 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for guardian-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:40:33Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:08:28Z._
