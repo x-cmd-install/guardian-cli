@@ -22,3 +22,27 @@
     - fallback-mnt-aur@repology
   licenses:
     - MIT
+- repo: vaur
+  srcname: guardian
+  binname: guardian
+  visiblename: guardian
+  version: 0.3.0
+  origversion: 0.3.0-1
+  status: unique
+  summary: Tool for converting images into data & back, aimed at users of embedded systems
+  maintainers:
+    - glyons@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: guardian-git
+  binname: guardian-git
+  visiblename: guardian-git
+  version: v0.0.5.4.g54d535d
+  origversion: v0.0.5.4.g54d535d-1
+  status: rolling
+  summary: Watches over your files and runs assigned tasks
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT
